@@ -1,8 +1,8 @@
 # DealBoard — Black Friday deals, checked by hand
 
-![Competition badge](https://make.fun/badge/black-friday-deal-finder-01.svg)
-![Rank badge](https://make.fun/badge/black-friday-deal-finder-01/Dimasapn-ai/black-friday-deal-finder/rank.svg)
-![Reward badge](https://make.fun/badge/black-friday-deal-finder-01/Dimasapn-ai/black-friday-deal-finder/reward.svg)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/Dimasapn-ai/black-friday-deal-finder/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/Dimasapn-ai/black-friday-deal-finder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 DealBoard is a Black Friday and Cyber Monday deal finder for shoppers. Every deal on the board
 was found and checked by hand on Black Friday weekend 2026: the product, the store selling it, a
